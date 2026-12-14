@@ -1,0 +1,9 @@
+body {
+  background-image: url(./images/hero.png);
+}
+
+.letter {
+  color: teal;
+  font-size: 20px;
+  text-align: center;
+}

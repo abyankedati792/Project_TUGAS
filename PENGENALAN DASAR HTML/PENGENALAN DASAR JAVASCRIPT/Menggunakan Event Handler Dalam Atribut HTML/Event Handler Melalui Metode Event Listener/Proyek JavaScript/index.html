@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Drag and Drop</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>Drag and Drop App</h1>
+      <p>Geser dan lepaskan list item dari kotak kiri ke kotak kanan</p>
+    </header>
+    <main>
+      <section class="container">
+        <div id="box-todo">
+          <h2 class="title-todo">To Do</h2>
+          <div class="list" draggable="true">List Item 1</div>
+          <div class="list" draggable="true">List Item 2</div>
+          <div class="list" draggable="true">List Item 3</div>
+        </div>
+        <div id="box-onprogress">
+          <h2 class="title-onprogress">On Progress</h2>
+          <div class="list" draggable="true">List Item 4</div>
+        </div>
+        <div id="box-done">
+          <h2 class="title-done">Done</h2>
+        </div>
+      </section>
+    </main>
+    <script src="drop.js"></script>
+  </body>
+</html>

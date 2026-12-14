@@ -1,0 +1,23 @@
+.list-a {
+  list-style-type: lower-alpha;
+}
+
+.list-b {
+  list-style-type: upper-roman;
+}
+
+.list-c {
+  list-style-type: none;
+}
+
+.list-d {
+  list-style-type: circle;
+}
+
+.list-e {
+  list-style-type: square;
+}
+
+.list-f {
+  list-style-type: none;
+}

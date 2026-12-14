@@ -1,0 +1,39 @@
+#color1 {
+  background: linear-gradient(to right, blue, cornflowerblue, aqua);
+  /* format nama warna */
+}
+
+#color2 {
+  background: linear-gradient(
+    to left,
+    rgb(0, 0, 255),
+    rgb(100, 149, 237),
+    rgb(0, 255, 255)
+  );
+  /* format rgb */
+}
+
+#color3 {
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 255, 1),
+    rgba(100, 149, 237, 0),
+    rgba(0, 255, 255, 0.6)
+  );
+  /* format rgba */
+}
+
+#color4 {
+  background: linear-gradient(to bottom, #0000ff, #6495ed, #00ffff);
+  /* format heksadesimal */
+}
+
+#color5 {
+  background: linear-gradient(
+    to right,
+    hsl (240, 100%, 50%),
+    hsl(219, 79%, 66%),
+    hsl(100, 100%, 50%)
+  );
+  /* format hsl */
+}

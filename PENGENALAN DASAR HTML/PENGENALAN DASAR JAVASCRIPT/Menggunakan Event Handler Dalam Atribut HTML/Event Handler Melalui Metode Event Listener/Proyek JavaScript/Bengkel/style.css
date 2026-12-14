@@ -1,0 +1,176 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  background: #f2f2f2;
+  color: #111;
+  transition: 0.3s;
+}
+
+/* Navbar */
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 80px;
+  background: #1f1f2e;
+  color: #fff;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 50px;
+  margin-left: auto;
+  margin-right: 30px;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+#icon {
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+/* Hero */
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 80px;
+  min-height: 80vh;
+}
+
+.intro {
+  flex: 1;
+}
+
+.banner-title h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.banner-title p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.banner {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.banner img {
+  width: 450px;
+  max-width: 100%;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  background: #111;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+.icons-whatsapp {
+  width: 22px;
+  height: 22px;
+}
+
+/* Services */
+
+.services-title,
+.gallery-title {
+  text-align: center;
+  margin: 40px 0 30px;
+}
+
+.services-list-container {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  padding-bottom: 60px;
+}
+
+.service-item {
+  text-align: center;
+}
+
+.service-item img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.service-item h2 {
+  margin-top: 15px;
+  font-size: 1rem;
+}
+
+/* Gallery */
+
+.gallery-list-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px 60px;
+}
+
+.gallery-list-container img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Footer */
+
+footer {
+  background: #1f1f2e;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Dark mode */
+
+body.dark {
+  background: #15151f;
+  color: #fff;
+}
+
+body.dark .hero {
+  background: #15151f;
+}
+
+body.dark .btn {
+  background: #3a3a4d;
+}
